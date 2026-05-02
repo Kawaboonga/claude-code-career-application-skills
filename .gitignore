@@ -1,0 +1,20 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Archives / temp
+*.zip
+*.tmp
+*.bak
+
+# Local Claude directories outside tracked package
+.claude/tmp/
+.claude/cache/
+
+# Python / tooling
+__pycache__/
+*.pyc
+
+node_modules/
